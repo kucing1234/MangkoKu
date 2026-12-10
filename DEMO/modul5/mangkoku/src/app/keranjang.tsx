@@ -1,4 +1,5 @@
 import { useRouter } from "expo-router";
+import * as Haptics from "expo-haptics";
 import * as Location from "expo-location";
 import { useState } from "react";
 import { Alert, FlatList, Pressable, Text, View } from "react-native";
@@ -31,6 +32,11 @@ export default function Keranjang() {
   };
 
   const handleCheckout = () => {
+    void Haptics.notificationAsync(
+      Haptics.NotificationFeedbackType.Success
+    ).catch((error: unknown) => {
+      console.warn("Getaran konfirmasi pesanan tidak tersedia.", error);
+    });
     const locationMessage = location
       ? `\nLokasi pengantaran: ${location.coords.latitude.toFixed(6)}, ${location.coords.longitude.toFixed(6)} (akurasi ${
           location.coords.accuracy === null

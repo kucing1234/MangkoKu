@@ -1,3 +1,4 @@
+import * as Haptics from "expo-haptics";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import { Pressable, Text, View } from "react-native";
@@ -26,6 +27,16 @@ export default function MenuDetail() {
     );
   }
 
+  const handleAddToCart = () => {
+    addToCart(item, qty);
+    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(
+      (error: unknown) => {
+        console.warn("Getaran tambah ke keranjang tidak tersedia.", error);
+      }
+    );
+    router.push("/keranjang");
+  };
+
   return (
     <View style={styles.detailContainer}>
       <Text style={styles.detailName}>{item.name}</Text>
@@ -51,10 +62,7 @@ export default function MenuDetail() {
 
           <Pressable
             style={styles.bigButton}
-            onPress={() => {
-              addToCart(item, qty);
-              router.push("/keranjang");
-            }}
+            onPress={handleAddToCart}
           >
             <Text style={styles.buttonText}>Tambah ke Keranjang</Text>
           </Pressable>

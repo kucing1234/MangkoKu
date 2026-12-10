@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import * as Haptics from "expo-haptics";
 import { useNavigation, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
 import {
@@ -51,6 +52,11 @@ export default function Index() {
 
   const handleOrder = (item: MenuItem) => {
     addToCart(item);
+    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(
+      (error: unknown) => {
+        console.warn("Getaran tambah ke keranjang tidak tersedia.", error);
+      }
+    );
   };
 
   const handleSignOut = async () => {
