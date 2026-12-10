@@ -1,0 +1,258 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 193 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(DOKUMENTASI TUGAS PEKAN DEMO) Tj
+0 -30 Td
+/F1 11 Tf
+(MODUL 5 - DEVICE ACCESS) Tj
+0 -30 Td
+/F1 11 Tf
+(Tema Project: Mangkoku) Tj
+0 -30 Td
+/F1 11 Tf
+(Versi: Modul 5) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+7 0 obj
+<< /Length 335 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(1. Tujuan dan Ruang Lingkup) Tj
+0 -30 Td
+/F1 11 Tf
+(- Melanjutkan project Modul 4 Mangkoku.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Mengimplementasikan fitur native device access.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Menyajikan lokasi pengiriman, bukti pembayaran,) Tj
+0 -30 Td
+/F1 11 Tf
+(  foto pesanan, dan informasi perangkat.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 460 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(2. Arsitektur Aplikasi) Tj
+0 -30 Td
+/F1 11 Tf
+(- Expo Router: navigasi antar halaman.) Tj
+0 -30 Td
+/F1 11 Tf
+(- React Native: rendering UI dan state.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Expo Location: permission dan koordinat GPS.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Expo Document Picker: pemilihan dokumen.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Expo Camera: pratinjau dan pengambilan foto.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Expo Device: library Device Access tambahan.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 11 0 R >> >> /Contents 10 0 R >>
+endobj
+13 0 obj
+<< /Length 497 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(3. Alur Location/GPS) Tj
+0 -30 Td
+/F1 11 Tf
+(1. Pengguna membuka halaman Lokasi Pengiriman.) Tj
+0 -30 Td
+/F1 11 Tf
+(2. getDeliveryLocation meminta foreground permission.) Tj
+0 -30 Td
+/F1 11 Tf
+(3. Jika granted, getCurrentPositionAsync dijalankan.) Tj
+0 -30 Td
+/F1 11 Tf
+(4. LocationObject disimpan ke state React.) Tj
+0 -30 Td
+/F1 11 Tf
+(5. Latitude, longitude, dan akurasi ditampilkan.) Tj
+0 -30 Td
+/F1 11 Tf
+(6. Jika ditolak atau gagal, aplikasi menampilkan alert.) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R >> >> /Contents 12 0 R >>
+endobj
+16 0 obj
+<< /Length 468 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(4. Alur Document Picker) Tj
+0 -30 Td
+/F1 11 Tf
+(1. Pengguna membuka halaman Bukti Pembayaran.) Tj
+0 -30 Td
+/F1 11 Tf
+(2. getDocumentAsync membuka picker sistem.) Tj
+0 -30 Td
+/F1 11 Tf
+(3. Tipe dokumen dibatasi ke PDF dan image.) Tj
+0 -30 Td
+/F1 11 Tf
+(4. Jika result tidak dibatalkan, assets[0] disimpan.) Tj
+0 -30 Td
+/F1 11 Tf
+(5. Nama, ukuran, MIME type, dan URI ditampilkan.) Tj
+0 -30 Td
+/F1 11 Tf
+(6. Tombol hapus mengosongkan state.) Tj
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 15 0 R >> >> /Contents 14 0 R >>
+endobj
+19 0 obj
+<< /Length 458 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(5. Alur Camera dan Expo Device) Tj
+0 -30 Td
+/F1 11 Tf
+(1. useCameraPermissions memeriksa status kamera.) Tj
+0 -30 Td
+/F1 11 Tf
+(2. Jika belum granted, aplikasi meminta permission.) Tj
+0 -30 Td
+/F1 11 Tf
+(3. CameraView menampilkan kamera dan mendukung ganti facing.) Tj
+0 -30 Td
+/F1 11 Tf
+(4. takePictureAsync menyimpan hasil ke state.) Tj
+0 -30 Td
+/F1 11 Tf
+(5. Expo Device membaca nama, brand, model, OS, CPU, dan tipe device.) Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 17 0 R >> >> /Contents 16 0 R >>
+endobj
+22 0 obj
+<< /Length 496 >>
+stream
+BT
+/F1 18 Tf
+72 790 Td
+(6. Pengujian dan Kepatuhan) Tj
+0 -30 Td
+/F1 11 Tf
+(- npm run lint: lolos tanpa error.) Tj
+0 -30 Td
+/F1 11 Tf
+(- npx tsc --noEmit: lolos.) Tj
+0 -30 Td
+/F1 11 Tf
+(- npx expo export --platform web: build berhasil.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Ditangani: permission ditolak, lokasi gagal, kamera belum siap.) Tj
+0 -30 Td
+/F1 11 Tf
+(- State dibersihkan saat bukti atau foto dihapus.) Tj
+0 -30 Td
+/F1 11 Tf
+(- Pengujian perangkat fisik tetap diperlukan untuk GPS dan kamera.) Tj
+ET
+endstream
+endobj
+23 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000154 00000 n 
+0000000280 00000 n 
+0000000524 00000 n 
+0000000594 00000 n 
+0000000720 00000 n 
+0000001106 00000 n 
+0000001176 00000 n 
+0000001302 00000 n 
+0000001814 00000 n 
+0000001885 00000 n 
+0000002014 00000 n 
+0000002563 00000 n 
+0000002634 00000 n 
+0000002763 00000 n 
+0000003283 00000 n 
+0000003354 00000 n 
+0000003483 00000 n 
+0000003993 00000 n 
+0000004064 00000 n 
+0000004193 00000 n 
+0000004741 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+4812
+%%EOF
